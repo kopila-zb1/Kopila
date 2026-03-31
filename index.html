@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kopila Yadav | Web Designer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+/* HEADER */
+header {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  text-align: center;
+}
+
+/* PROFILE PIC (ONLY ONE IMAGE) */
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #38bdf8;
+  margin-bottom: 15px;
+}
+
+.profile-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* TEXT */
+header h1 {
+  font-size: 2.5rem;
+}
+
+header p {
+  color: #38bdf8;
+  margin: 10px 0 20px;
+}
+
+/* NAV */
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #e2e8f0;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 20px;
+  border-left: 4px solid #38bdf8;
+  padding-left: 10px;
+}
+
+/* PROJECTS */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.project {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.project:hover {
+  transform: translateY(-8px);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+  <!-- ONLY IMAGE (FIXED) -->
+  <div class="profile-pic">
+    <img src="ddd.png" alt="Cute Dinosaur">
+  </div>
+
+  <h1>Kopila Yadav</h1>
+  <p>Creative Web Designer</p>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Hi, I'm <strong>Kopila Yadav</strong>, a passionate <strong>Web Designer</strong> who loves creating modern and visually appealing websites.  
+    I enjoy animations, smooth UI, and adding fun elements like cute dinosaurs 🦖.
+  </p>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="projects">
+
+    <div class="project">
+      <h3>Portfolio Website</h3>
+      <p>Modern portfolio with clean UI and responsive design.</p>
+    </div>
+
+    <div class="project">
+      <h3>Landing Page</h3>
+      <p>Attractive landing page focused on user experience.</p>
+    </div>
+
+    <div class="project">
+      <h3>E-commerce UI</h3>
+      <p>Minimal shopping interface with smooth layout.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: kopilayadav586@gmail.com</p>
+  <p>Instagram: kopila_zb1</p>
+</section>
+
+<footer>
+  <p>© 2026 Kopila Yadav 🦖</p>
+</footer>
+
+</body>
+</html>
